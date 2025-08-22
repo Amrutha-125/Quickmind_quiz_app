@@ -1,0 +1,26 @@
+
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign up — QuickMind</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="topbar"><h1>QuickMind — Sign up</h1></header>
+    <section class="card">
+      <form id="signup-form">
+        <label class="input-group"><input id="su-email" type="email" placeholder="Email" required></label>
+        <label class="input-group"><input id="su-password" type="password" placeholder="Password (6+ chars)" required></label>
+        <button class="btn primary" type="submit">Sign up</button>
+      </form>
+      <p style="margin-top:12px;color:var(--muted)">Already have an account? <a href="login.html">Login</a></p>
+      <p id="signupError" style="color:#fca5a5;"></p>
+    </section>
+  </main>
+
+  <script type="module" src="js/signup.js"></script>
+</body>
+</html>

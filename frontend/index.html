@@ -1,0 +1,48 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Quiz — QuickMind</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="topbar">
+      <h1>QuickMind — Online Quiz</h1>
+      <p class="subtitle">Test your knowledge — instant results, neat UI</p>
+    </header>
+
+    <section id="intro" class="card">
+      <div class="intro-left">
+        <h2>Ready to play?</h2>
+        <p>Enter your name, answer the questions, and see your score at the end.</p>
+        <label class="input-group"><input id="userName" placeholder="Your name (optional)" /></label>
+        <button id="startBtn" class="btn">Start Quiz</button>
+      </div>
+      <div class="intro-right"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=60" alt="illustration"/></div>
+    </section>
+
+    <section id="quiz" class="card hidden">
+      <button id="restartBtn" class="btn ghost top-restart">Restart</button>
+      <div id="questionsContainer"></div>
+      <div class="quiz-actions">
+        <button id="submitBtn" class="btn primary hidden">Submit Answers</button>
+      </div>
+    </section>
+
+    <section id="result" class="card hidden">
+      <h2>Result</h2>
+      <p id="scoreText"></p>
+      <div id="detailList"></div>
+      <button id="playAgainBtn" class="btn">Play Again</button>
+      <button id="logoutBtn" class="btn ghost" style="margin-left:12px">Logout</button>
+    </section>
+
+    <footer class="footer"><small>Made with ❤️ — QuickMind</small></footer>
+  </main>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

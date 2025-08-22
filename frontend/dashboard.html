@@ -1,0 +1,48 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta chasrset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin — QuickMind</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="topbar">
+      <h1>QuickMind — Admin</h1>
+      <p class="subtitle">Manage quiz questions</p>
+    </header>
+
+    <section class="card">
+      <div style="display:flex;gap:12px;align-items:center">
+        <input id="searchQ" placeholder="Search question..." style="flex:1;padding:8px;border-radius:8px;background:var(--glass);border:none;color:inherit"/>
+        <button id="logoutBtn" class="btn ghost">Logout</button>
+      </div>
+
+      <h3 style="margin-top:18px">Add / Edit Question</h3>
+      <form id="questionForm">
+        <input id="qId" type="hidden">
+        <label class="input-group"><input id="qText" placeholder="Question text" required></label>
+        <label class="input-group"><input id="opt0" placeholder="Option 1" required></label>
+        <label class="input-group"><input id="opt1" placeholder="Option 2" required></label>
+        <label class="input-group"><input id="opt2" placeholder="Option 3" required></label>
+        <label class="input-group"><input id="opt3" placeholder="Option 4" required></label>
+        <label class="input-group"><input id="answerIdx" type="number" min="0" max="3" placeholder="Correct option index (0-3)" required></label>
+        <div style="display:flex;gap:10px;margin-top:10px">
+          <button class="btn primary" id="saveBtn" type="submit">Save</button>
+          <button class="btn ghost" id="clearBtn" type="button">Clear</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card" style="margin-top:12px">
+      <h3>Questions</h3>
+      <div id="questionsList"></div>
+    </section>
+  </main>
+
+  <script type="module" src="js/dashboard.js"></script>
+</body>
+</html>
